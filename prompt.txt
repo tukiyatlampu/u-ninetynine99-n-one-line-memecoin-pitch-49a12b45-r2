@@ -1,0 +1,1 @@
+Write a one-line memecoin pitch: invent a memecoin (name and ticker) and pitch it in a single line of at most 160 characters.
